@@ -1,6 +1,6 @@
 # Documentação Técnica do Projeto SAFe Diary
 
-Este documento apresenta informações essenciais do projeto **SAFe Diary**. Aqui você encontrará requisitos, visão geral da arquitetura, descrição funcional e detalhes sobre o código.
+Este documento apresenta informações essenciais do projeto **SAFe Diary**. Aqui você encontrará requisitos e visão geral da arquitetura.
 
 ## 1. Requisitos Funcionais e Não Funcionais
 
