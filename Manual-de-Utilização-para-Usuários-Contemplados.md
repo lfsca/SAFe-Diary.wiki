@@ -1,4 +1,4 @@
-##**1. Instalação e Execução da Aplicação**
+## **1. Instalação e Execução da Aplicação**
 
 Instale as dependências:
 pip install -r requirements.txt
