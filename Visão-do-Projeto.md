@@ -1,11 +1,11 @@
-Cenário Positivo 1: Consulta bem-sucedida de desafios
+## Cenário Positivo 1: Consulta bem-sucedida de desafios
 Mariana é engenheira de software e quer entender melhor como a metodologia SAFe aborda a resolução de conflitos em equipes ágeis. Ela acessa o sistema, faz login com sucesso e utiliza o filtro por categoria para encontrar desafios sobre comunicação. Ao selecionar um desafio, ela visualiza a descrição completa e as soluções sugeridas pela comunidade. Mariana registra uma ocorrência relatando um caso parecido em sua empresa e consulta estatísticas para ver quais soluções receberam mais avaliações positivas. Ela também salva o PDF gerado pelo sistema para compartilhar com seus colegas.
 
-Cenário Positivo 2: Proposta de novo desafio aprovada
+## Cenário Positivo 2: Proposta de novo desafio aprovada
 Eduardo, entusiasta do SAFe, percebe que não existe um desafio específico sobre integração contínua no sistema. Após se cadastrar, ele propõe um novo desafio descrevendo a dificuldade de sincronizar equipes de diferentes áreas em uma grande organização. Dias depois, recebe a notificação de que sua proposta foi aprovada pelo administrador. Ele retorna ao sistema, vê sua contribuição listada entre os desafios recentes e comenta uma possível solução. Outros usuários avaliam positivamente sua sugestão, reforçando a colaboração na plataforma.
 
-Cenário Negativo 1: Cadastro incompleto impede login
+## Cenário Negativo 1: Cadastro incompleto impede login
 Leila tenta criar uma conta, mas não finaliza o processo de confirmação por e-mail. Mais tarde, tenta fazer login e recebe uma mensagem de erro dizendo que sua conta está inativa. Leila fica confusa e, sem encontrar ajuda imediata, desiste temporariamente de acessar o sistema. Esse cenário reforça a importância de instruções claras e de um processo de cadastro simples para evitar frustração dos novos usuários.
 
-Cenário Negativo 2: Proposta rejeitada e ausência de feedback
+## Cenário Negativo 2: Proposta rejeitada e ausência de feedback
 Carlos propõe uma solução para um desafio existente, mas o administrador a rejeita sem justificar a decisão. Carlos apenas recebe uma notificação genérica de que sua sugestão foi recusada, sem detalhes. Sem entender o motivo da rejeição, ele se sente desencorajado a colaborar novamente e não retorna ao sistema por um tempo. Esse cenário destaca a necessidade de mensagens de feedback detalhadas para incentivar a participação contínua da comunidade.
