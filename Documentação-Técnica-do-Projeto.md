@@ -28,7 +28,28 @@ Este documento apresenta informações essenciais do projeto **SAFe Diary**. Aqu
 * [RNF4] O código deve ser organizado para favorecer a manutenibilidade, seguindo princípios de design como divisão em services e forms.
 * [RNF5] O sistema deve ser compatível com os principais navegadores modernos (Chrome, Firefox, Safari e Edge).
 
-## 2. Visão Geral da Arquitetura
+## 2. Modelagem
+
+![image](https://github.com/user-attachments/assets/42a142fe-7225-4534-ac8b-92be7b0a6ce8)
+
+A entidade SAFeChallenges representa os desafios em si. Cada desafio possui um título (title), uma descrição detalhada (description) e uma data de criação (created_in).
+
+A entidade Solution armazena as soluções propostas para os desafios. Cada solução está associada a um desafio (challenge) e a um autor (author), que é um usuário cadastrado no sistema. A solução inclui uma descrição (description), a data de criação (created_at) e um campo de status (status) que indica se a solução está pendente, aprovada ou rejeitada.
+
+A entidade Ocurrence representa registros reais de quando e onde um desafio foi observado. Assim como a solução, ela está vinculada a um desafio (challenge) e a um usuário (user) que registrou a ocorrência. Os campos adicionais incluem a data da ocorrência (occurred_at), uma descrição opcional (notes) e um campo de status que segue a mesma lógica das soluções.
+
+Por fim, a entidade User (padrão do Django) representa os usuários do sistema. Esses usuários podem tanto propor soluções quanto registrar ocorrências. A tabela de usuários inclui informações como nome de usuário, e-mail, permissões administrativas, entre outros.
+
+Os relacionamentos principais são:
+
+* Um desafio (SAFeChallenge) pode ter várias soluções (Solution) e várias ocorrências (Ocurrence);
+
+* Cada solução e cada ocorrência está associada a um único desafio;
+
+* Cada solução e cada ocorrência está associada a um único usuário.
+
+
+## 3. Visão Geral da Arquitetura
 
 O projeto segue a estrutura típica de aplicativos Django:
 
