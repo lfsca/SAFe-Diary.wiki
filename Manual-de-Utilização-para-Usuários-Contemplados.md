@@ -14,7 +14,10 @@ python manage.py runserver
 Se faltar alguma dependência, verifique se está usando o ambiente virtual correto.
 
 ## **2. Criar Conta**
-* Acesse /register.
+
+* Abra a sidebar
+
+* Acesse register.
 
 * Preencha nome de usuário, e‑mail, senha e confirmação de senha.
 
@@ -23,7 +26,10 @@ Se faltar alguma dependência, verifique se está usando o ambiente virtual corr
 * Campos e validações estão definidos em RegisterForm. Se as senhas não coincidirem, o sistema exibirá a mensagem “As senhas não coincidem”.
 
 ## **3. Fazer Login**
-* Visite /login.
+
+* Abra a sidebar
+
+* Acesse login.
 
 * Informe usuário e senha.
 
@@ -44,17 +50,17 @@ Se faltar alguma dependência, verifique se está usando o ambiente virtual corr
 
 * Logout
 
-* Usuários autenticados veem links adicionais e administradores ganham acesso à área Manage.
+* Usuários administradores autenticados veem links adicionais e administradores ganham acesso à área Manage e Add Challenge.
 
 ## **5. Registrar um Challenge (Administrador)**
-* Acesse /register-challenge.
+* Acesse Add Challenge.
 
-* Escolha o tipo de desafio e descreva em detalhes.
+* Escreva o nome do desafio e descreva em detalhes.
 
 * Envie o formulário para salvar.
 
 ## **6. Visualizar Challenges**
-* Visite /challenges.
+* Visite Challenges.
 
 * Selecione um desafio na lista central.
 
@@ -113,5 +119,15 @@ Se faltar alguma dependência, verifique se está usando o ambiente virtual corr
 
 * Filtros incompletos impedem a listagem de itens. Se nenhum resultado aparecer, verifique se todos os campos estão preenchidos.
 
-## **12. Logout**
+## **12. Avaliar Solução**
+
+* Na página de desafios, selecione um desafio que possua soluções aprovadas.
+
+* Abaixo de cada solução, clique em “Avaliar” (visível apenas se a solução estiver com status accepted).
+
+* Preencha a nota (1 a 5) e uma explicação opcional.
+
+* Envie o formulário.
+
+## **13. Logout**
 * Selecione “Logout” no menu lateral para encerrar a sessão. Você retornará à página de login.
