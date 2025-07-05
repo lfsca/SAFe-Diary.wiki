@@ -30,7 +30,7 @@ Este documento apresenta informações essenciais do projeto **SAFe Diary**. Aqu
 
 ## 2. Modelagem
 
-![image](https://github.com/user-attachments/assets/42a142fe-7225-4534-ac8b-92be7b0a6ce8)
+![image](https://github.com/user-attachments/assets/a2fe5ca2-7d95-40b9-a447-b6665f1a0fe5)
 
 A entidade SAFeChallenges representa os desafios em si. Cada desafio possui um título (title), uma descrição detalhada (description) e uma data de criação (created_in).
 
@@ -38,15 +38,21 @@ A entidade Solution armazena as soluções propostas para os desafios. Cada solu
 
 A entidade Ocurrence representa registros reais de quando e onde um desafio foi observado. Assim como a solução, ela está vinculada a um desafio (challenge) e a um usuário (user) que registrou a ocorrência. Os campos adicionais incluem a data da ocorrência (occurred_at), uma descrição opcional (notes) e um campo de status que segue a mesma lógica das soluções.
 
-Por fim, a entidade User (padrão do Django) representa os usuários do sistema. Esses usuários podem tanto propor soluções quanto registrar ocorrências. A tabela de usuários inclui informações como nome de usuário, e-mail, permissões administrativas, entre outros.
+A entidade SolutionEvaluation permite que usuários avaliem as soluções propostas. Cada avaliação está vinculada a uma solução (solution) e a um usuário (user) que realizou a avaliação. Os campos incluem uma nota (rating), uma explicação opcional (explanation) e a data de criação da avaliação (created_at). Existe uma restrição de unicidade que impede que um mesmo usuário avalie mais de uma vez a mesma solução.
+
+Por fim, a entidade User (padrão do Django) representa os usuários do sistema. Esses usuários podem tanto propor soluções quanto registrar ocorrências e avaliar soluções. A tabela de usuários inclui informações como nome de usuário, e-mail, permissões administrativas, entre outros.
 
 Os relacionamentos principais são:
 
-* Um desafio (SAFeChallenge) pode ter várias soluções (Solution) e várias ocorrências (Ocurrence);
+Um desafio (SAFeChallenge) pode ter várias soluções (Solution) e várias ocorrências (Ocurrence);
 
-* Cada solução e cada ocorrência está associada a um único desafio;
+Cada solução e cada ocorrência está associada a um único desafio;
 
-* Cada solução e cada ocorrência está associada a um único usuário.
+Cada solução e cada ocorrência está associada a um único usuário;
+
+Uma solução pode receber várias avaliações (SolutionEvaluation);
+
+Cada avaliação está vinculada a uma única solução e a um único usuário (um usuário só pode avaliar uma mesma solução uma vez).
 
 
 ## 3. Visão Geral da Arquitetura
