@@ -54,8 +54,27 @@ Os relacionamentos principais são:
 
 * Cada avaliação está vinculada a uma única solução e a um único usuário (um usuário só pode avaliar uma mesma solução uma vez).
 
+## 3. Testes do Sistema
 
-## 3. Visão Geral da Arquitetura
+Os testes foram desenvolvidos com o framework de testes do Django (TestCase), cobrindo os principais fluxos da aplicação, como registro de usuários, criação de desafios, submissão de soluções, registro de ocorrências e avaliações.
+
+Tipos de testes realizados:
+Formulários: Verificam a validade dos dados, como senhas que não coincidem no cadastro.
+
+Serviços: Testes da lógica de negócio, como mudança de status de uma ocorrência.
+
+Views (páginas): Simulação de requisições GET e POST para verificar se as páginas funcionam corretamente e com as permissões adequadas.
+
+Destaques:
+Apenas administradores acessam a criação de desafios.
+
+Soluções só podem ser avaliadas se estiverem com status accepted.
+
+Testes garantem que redirecionamentos, mensagens e persistência estejam corretos.
+
+Dependências externas como o ChallengeMatcher foram testadas com uso de mocks.
+
+## 4. Visão Geral da Arquitetura
 
 O projeto segue a estrutura típica de aplicativos Django:
 
