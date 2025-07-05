@@ -87,4 +87,5 @@ O projeto segue a estrutura típica de aplicativos Django:
 - `safeproj/urls.py` arquivo de roteamento principal do projeto Django. Inclui as rotas globais e conecta as URLs dos apps individuais (como core).
 - `safeproj/settings.py` define as configurações globais do projeto, como apps instalados, banco de dados, diretórios estáticos, configuração de templates, autenticação e internacionalização.
 - `safeproj/templates/` diretório que armazena os arquivos HTML utilizados pelas views. Os templates são organizados para refletir as páginas do sistema, como home.html, challenges.html, register.html, etc.
+- `safeproj/core/views.py` define as views da aplicação, responsáveis por controlar o fluxo entre os dados (models), regras de negócio (services), formulários e templates.
 
