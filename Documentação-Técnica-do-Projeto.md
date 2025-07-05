@@ -65,7 +65,7 @@ Tipos de testes realizados:
 
 * Views (páginas): Simulação de requisições GET e POST para verificar se as páginas funcionam corretamente e com as permissões adequadas.
 
-Destaques:
+Exemplos:
 * Apenas administradores acessam a criação de desafios.
 
 * Soluções só podem ser avaliadas se estiverem com status accepted.
