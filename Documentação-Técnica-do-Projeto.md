@@ -83,4 +83,9 @@ O projeto segue a estrutura típica de aplicativos Django:
 - `safeproj/core/services.py` implementa regras de negócio reutilizáveis (por exemplo `ChallengeMatcher` e `StatusTransitionService`).
 - `safeproj/core/views.py` define as views, que renderizam templates localizados em `safeproj/templates/`.
 - Arquivos estáticos (CSS e JS) ficam em `safeproj/static/`.
+- safeproj/core/tests.py` contém os testes automatizados do sistema, utilizando TestCase. Cobre validações de formulários, lógica de serviços, e o comportamento das views por meio de simulações com o cliente de testes (Client).
+- safeproj/core/urls.py` mapeia as URLs para as views correspondentes. É o ponto de entrada das rotas específicas da aplicação core.
+- safeproj/urls.py` arquivo de roteamento principal do projeto Django. Inclui as rotas globais e conecta as URLs dos apps individuais (como core).
+- safeproj/settings.py` define as configurações globais do projeto, como apps instalados, banco de dados, diretórios estáticos, configuração de templates, autenticação e internacionalização.
+- safeproj/templates/` diretório que armazena os arquivos HTML utilizados pelas views. Os templates são organizados para refletir as páginas do sistema, como home.html, challenges.html, register.html, etc.
 
