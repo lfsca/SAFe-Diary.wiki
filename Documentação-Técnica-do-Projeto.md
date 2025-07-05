@@ -59,20 +59,20 @@ Os relacionamentos principais são:
 Os testes foram desenvolvidos com o framework de testes do Django (TestCase), cobrindo os principais fluxos da aplicação, como registro de usuários, criação de desafios, submissão de soluções, registro de ocorrências e avaliações.
 
 Tipos de testes realizados:
-Formulários: Verificam a validade dos dados, como senhas que não coincidem no cadastro.
+* Formulários: Verificam a validade dos dados, como senhas que não coincidem no cadastro.
 
-Serviços: Testes da lógica de negócio, como mudança de status de uma ocorrência.
+* Serviços: Testes da lógica de negócio, como mudança de status de uma ocorrência.
 
-Views (páginas): Simulação de requisições GET e POST para verificar se as páginas funcionam corretamente e com as permissões adequadas.
+* Views (páginas): Simulação de requisições GET e POST para verificar se as páginas funcionam corretamente e com as permissões adequadas.
 
 Destaques:
-Apenas administradores acessam a criação de desafios.
+* Apenas administradores acessam a criação de desafios.
 
-Soluções só podem ser avaliadas se estiverem com status accepted.
+* Soluções só podem ser avaliadas se estiverem com status accepted.
 
-Testes garantem que redirecionamentos, mensagens e persistência estejam corretos.
+* Testes garantem que redirecionamentos, mensagens e persistência estejam corretos.
 
-Dependências externas como o ChallengeMatcher foram testadas com uso de mocks.
+* Dependências externas como o ChallengeMatcher foram testadas com uso de mocks.
 
 ## 4. Visão Geral da Arquitetura
 
