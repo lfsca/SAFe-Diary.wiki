@@ -44,15 +44,15 @@ Por fim, a entidade User (padrão do Django) representa os usuários do sistema.
 
 Os relacionamentos principais são:
 
-Um desafio (SAFeChallenge) pode ter várias soluções (Solution) e várias ocorrências (Ocurrence);
+* Um desafio (SAFeChallenge) pode ter várias soluções (Solution) e várias ocorrências (Ocurrence);
 
-Cada solução e cada ocorrência está associada a um único desafio;
+* Cada solução e cada ocorrência está associada a um único desafio;
 
-Cada solução e cada ocorrência está associada a um único usuário;
+* Cada solução e cada ocorrência está associada a um único usuário;
 
-Uma solução pode receber várias avaliações (SolutionEvaluation);
+* Uma solução pode receber várias avaliações (SolutionEvaluation);
 
-Cada avaliação está vinculada a uma única solução e a um único usuário (um usuário só pode avaliar uma mesma solução uma vez).
+* Cada avaliação está vinculada a uma única solução e a um único usuário (um usuário só pode avaliar uma mesma solução uma vez).
 
 
 ## 3. Visão Geral da Arquitetura
